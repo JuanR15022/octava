@@ -98,6 +98,11 @@ el plazo de aviso (730 días en todas) protege a quien la añadió a su cuenta, 
 devuelve error y suena el respaldo local (`src/voz/voz.gd`). En inglés siguen las voces premade de ElevenLabs.
 Lista en `src/voz/voces.gd` (`NATIVAS`). Elegidas el 10 dic 2026.
 
+Las frases fijas de partida (las de los rivales, las del narrador y la prueba de voz, en español y en inglés) vienen
+ya grabadas dentro del programa (`sonido/voz/`, 262 audios, 14 dic 2026, plan de pago Creator): suenan en cualquier PC
+sin clave ni conexión. Se rehacen con `tools/empaquetar_voces.gd`. Igual que las frases de estudio de `sonido/ensenanza/`,
+ese audio solo se puede usar como parte de OCTAVA (ver `LICENSE`).
+
 | Voz | id | Acento | Quién la usa |
 |---|---|---|---|
 | Leo Timoteo | `la6RPabI2cxKM6nIEr7B` | latinoamericano | Nico |

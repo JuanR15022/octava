@@ -294,6 +294,8 @@ func test_la_partida_presenta_al_rival_junto_a_su_reloj(arbol: SceneTree) -> Str
 
 func test_el_subtitulo_espera_a_la_voz_y_conserva_el_respaldo(arbol: SceneTree) -> String:
 	_preparar()
+	# Prueba el camino del servicio: las frases de Nico no deben salir del audio que trae el programa.
+	Voz.usar_frases = false
 	var ajuste: int = Hablar.nivel("rival")
 	Ajustes.poner("hablar_rival", Hablar.Nivel.VOZ)
 	var respuestas: Array[Callable] = []
@@ -322,6 +324,7 @@ func test_el_subtitulo_espera_a_la_voz_y_conserva_el_respaldo(arbol: SceneTree) 
 	pantalla.queue_free()
 	await arbol.process_frame
 	Ajustes.poner("hablar_rival", ajuste)
+	Voz.usar_frases = true
 	_soltar()
 	return motivo
 

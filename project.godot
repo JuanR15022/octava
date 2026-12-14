@@ -4,7 +4,7 @@ config_version=5
 [application]
 
 config/name="OCTAVA"
-config/version="0.8.1"
+config/version="0.8.2"
 run/main_scene="res://src/principal.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/auto_accept_quit=false

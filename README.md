@@ -6,7 +6,7 @@ explicaciones y vista 3D opcional.
 
 ## Descargar y jugar
 
-1. Baja `Octava-0.8.1-windows.zip` desde **[Releases](https://github.com/JuanR15022/octava/releases/latest)**.
+1. Baja `Octava-0.8.2-windows.zip` desde **[Releases](https://github.com/JuanR15022/octava/releases/latest)**.
 2. Descomprímelo (clic derecho → Extraer todo) y abre `Octava\Octava.exe`. No hay que instalar nada.
 - Windows puede mostrar «Windows protegió su PC» porque el archivo no está firmado: pulsa **Más información → Ejecutar de todas formas**.
 
@@ -37,8 +37,9 @@ carpeta: al copiar el programa a otro PC no viajan con él (cópialos aparte si 
 - También puedes escribir la jugada (por ejemplo `Cf3` o `e4`) en la casilla de texto de la partida.
 
 ## Voz y conexión
-El programa funciona sin internet. La voz del narrador usa las voces de Windows; solo si en ese PC existe la variable
-`ELEVENLABS_API_KEY` usa además ese servicio. «Traer de lichess» (en Mis partidas) sí necesita conexión.
+El programa funciona sin internet. Las frases fijas (lo que dicen los rivales, el narrador y las explicaciones de
+Aprender) vienen grabadas con voces naturales y suenan en cualquier PC. Lo que cambia en cada partida (los comentarios
+de la revisión) usa las voces de Windows; solo si en ese PC existe la variable `ELEVENLABS_API_KEY` usa además ese servicio. «Traer de lichess» (en Mis partidas) sí necesita conexión.
 
 ## Los niveles de los rivales
 Los números que ves junto a cada rival y cada nivel del bot salen de un torneo de calibración contra Stockfish limitado

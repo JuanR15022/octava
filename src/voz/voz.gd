@@ -21,6 +21,9 @@ const MAXIMO_TEXTO: int = 600
 const ENFRIAMIENTO_MS: int = 300000
 const VARIABLE: String = "ELEVENLABS_API_KEY"
 const CARPETA_ESTUDIO: String = "res://sonido/ensenanza"
+## Frases fijas de partida (rivales, narrador, prueba de voz) que vienen con el programa: suenan en cualquier PC,
+## sin clave ni conexion. Las deja tools/empaquetar_voces.gd.
+const CARPETA_FRASES: String = "res://sonido/voz"
 
 var presupuesto: PresupuestoVoz = PresupuestoVoz.new()
 var revision: VozRevision
@@ -28,6 +31,10 @@ var revision: VozRevision
 var transporte: Callable = Callable()
 ## Solo para pruebas: reemplaza a la voz local. func(texto) -> bool.
 var respaldo: Callable = Callable()
+## Solo para pruebas: false para que las frases fijas no salgan del audio que trae el programa.
+var usar_frases: bool = true
+## De donde salio el ultimo audio que sono de lo guardado: "usuario" (su cache) o "programa" (sonido/voz).
+var ultima_fuente: String = ""
 var ultimo_origen: String = ""
 var _altavoz: AudioStreamPlayer
 var _tono: AudioEffectPitchShift
@@ -150,7 +157,16 @@ func decir(texto: String, personaje: String = "narrador", voz: String = "", forz
 		var guardado: PackedByteArray = FileAccess.get_file_as_bytes(ruta)
 		if not guardado.is_empty():
 			_cancelar_espera()
+			ultima_fuente = "usuario"
 			_sonar(guardado, limpio, "cache", personaje)
+			return true
+	var empaquetada: String = CARPETA_FRASES.path_join(ruta.get_file())
+	if usar_frases and ResourceLoader.exists(empaquetada, "AudioStreamMP3"):
+		var audio: AudioStreamMP3 = load(empaquetada) as AudioStreamMP3
+		if audio != null and not audio.data.is_empty():
+			_cancelar_espera()
+			ultima_fuente = "programa"
+			_sonar(audio.data, limpio, "cache", personaje)
 			return true
 	var creditos: int = PresupuestoVoz.costo(limpio, MODELO)
 	if servicio_disponible() and presupuesto.puede(creditos, PresupuestoVoz.hoy()):

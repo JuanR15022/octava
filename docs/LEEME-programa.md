@@ -24,8 +24,9 @@ carpeta: al copiar el programa a otro PC no viajan con él (cópialos aparte si 
 - También puedes escribir la jugada (por ejemplo `Cf3` o `e4`) en la casilla de texto de la partida.
 
 ## Voz y conexión
-El programa funciona sin internet. La voz del narrador usa las voces de Windows; solo si en ese PC existe la variable
-`ELEVENLABS_API_KEY` usa además ese servicio. «Traer de lichess» (en Mis partidas) sí necesita conexión.
+El programa funciona sin internet. Las frases fijas (lo que dicen los rivales, el narrador y las explicaciones de
+Aprender) vienen grabadas con voces naturales y suenan en cualquier PC. Lo que cambia en cada partida (los comentarios
+de la revisión) usa las voces de Windows; solo si en ese PC existe la variable `ELEVENLABS_API_KEY` usa además ese servicio. «Traer de lichess» (en Mis partidas) sí necesita conexión.
 
 ## Los niveles de los rivales
 Los números que ves junto a cada rival y cada nivel del bot salen de un torneo de calibración contra Stockfish limitado

@@ -1,0 +1,48 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="OCTAVA"
+config/version="0.8.1"
+run/main_scene="res://src/principal.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/auto_accept_quit=false
+config/icon="res://arte/marca/icono.svg"
+boot_splash/bg_color=Color(0.09, 0.07, 0.06, 1)
+boot_splash/image="res://arte/marca/arranque.png"
+boot_splash/fullsize=false
+
+[autoload]
+
+Ajustes="*res://src/autoload/ajustes.gd"
+Sonido="*res://src/autoload/sonido.gd"
+Musica="*res://src/autoload/musica.gd"
+Voz="*res://src/voz/voz.gd"
+
+[audio]
+
+general/text_to_speech=true
+
+[debug]
+
+gdscript/warnings/unused_variable=2
+gdscript/warnings/unused_local_constant=2
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/min_width=1100
+window/size/min_height=700
+window/stretch/mode="disabled"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://i18n/textos.es.translation", "res://i18n/textos.en.translation", "res://i18n/aprender.es.translation", "res://i18n/aprender.en.translation")
+locale/fallback="es"
+
+[rendering]
+
+anti_aliasing/quality/msaa_2d=2
+environment/defaults/default_clear_color=Color(0.09, 0.07, 0.06, 1)

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <defs>
+    <radialGradient id="mesa" cx="42%" cy="36%" r="80%">
+      <stop offset="0" stop-color="#3a2a1c"/>
+      <stop offset="1" stop-color="#17120f"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#mesa)" stroke="#c9a24a" stroke-width="3"/>
+  <g transform="translate(14 13)" fill="#c9a24a">
+    <rect x="31" y="78" width="38" height="9"/>
+    <circle cx="31" cy="82.5" r="4.5"/>
+    <circle cx="69" cy="82.5" r="4.5"/>
+    <path d="M44.5 55 Q44 69 35 78 L65 78 Q56 69 55.5 55 Z"/>
+    <ellipse cx="50" cy="53" rx="13.5" ry="3.4"/>
+    <circle cx="50" cy="39" r="11.5"/>
+    <g fill="#e0bd6e">
+      <path d="M39.5 23.5 L38 10.5 L44.5 16.5 L50 7.5 L55.5 16.5 L62 10.5 L60.5 23.5 Z"/>
+      <circle cx="38" cy="10.5" r="2.1"/>
+      <circle cx="50" cy="7.5" r="2.1"/>
+      <circle cx="62" cy="10.5" r="2.1"/>
+    </g>
+  </g>
+</svg>

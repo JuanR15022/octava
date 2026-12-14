@@ -1,0 +1,17 @@
+# Motor de Godot (enlazado desde vector-zero; ver tools/preparar.sh)
+tools/godot/
+# Motores de ajedrez descargados (tools/instalar_motores.sh). Sus licencias van en motores/*/LICENCIA
+motores/*/bin/
+motores/*/descarga/
+# Godot
+.godot/
+*.translation
+# Salidas
+build/
+logs/
+*.tmp
+override.cfg
+__pycache__/
+.claude/
+# Tablas de finales Syzygy: descarga opcional del jugador (tools/bajar_syzygy.py)
+motores/syzygy/

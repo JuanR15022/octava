@@ -1,0 +1,65 @@
+{
+  "adaptador": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "api": "1.4.357",
+  "fecha": "2026-12-11T01:40:42",
+  "niveles": {
+    "0": {
+      "cuadros": 10298,
+      "fps": 1287.25,
+      "gpu_max_ms": 0.436000004410744,
+      "gpu_media_ms": 0.347414936405127,
+      "gpu_p95_ms": 0.377999998629093,
+      "max_ms": 17.9,
+      "media_ms": 0.776860652553894,
+      "p95_ms": 1.035,
+      "p99_ms": 1.308,
+      "sobre_20ms": 0,
+      "tirones": [
+        "cuadro 6048: 17.9 ms (jugada 6 de la exhibicion)"
+      ]
+    },
+    "1": {
+      "cuadros": 6219,
+      "fps": 777.375,
+      "gpu_max_ms": 0.948999971151352,
+      "gpu_media_ms": 0.852950474374029,
+      "gpu_p95_ms": 0.92399999499321,
+      "max_ms": 6.623,
+      "media_ms": 1.28656070107734,
+      "p95_ms": 1.431,
+      "p99_ms": 1.576,
+      "sobre_20ms": 0,
+      "tirones": []
+    },
+    "2": {
+      "cuadros": 4255,
+      "fps": 531.875,
+      "gpu_max_ms": 2.26500011980534,
+      "gpu_media_ms": 1.53374524015482,
+      "gpu_p95_ms": 1.64300000667572,
+      "max_ms": 4.881,
+      "media_ms": 1.88039482961222,
+      "p95_ms": 2.108,
+      "p99_ms": 2.35,
+      "sobre_20ms": 0,
+      "tirones": []
+    },
+    "3": {
+      "cuadros": 2752,
+      "fps": 344.0,
+      "gpu_max_ms": 4.0499999448657,
+      "gpu_media_ms": 2.56168240979368,
+      "gpu_p95_ms": 2.69199997931719,
+      "max_ms": 4.424,
+      "media_ms": 2.90743822674418,
+      "p95_ms": 3.203,
+      "p99_ms": 3.445,
+      "sobre_20ms": 0,
+      "tirones": []
+    }
+  },
+  "ventana": [
+    1600,
+    900
+  ]
+}

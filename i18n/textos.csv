@@ -1,0 +1,697 @@
+keys,es,en
+LEMA,Todo peón llega,Every pawn arrives
+EXH_INMORTAL,"«La Inmortal» · Anderssen – Kieseritzky, Londres 1851","“The Immortal Game” · Anderssen – Kieseritzky, London 1851"
+EXH_OPERA,"«La partida de la Ópera» · Morphy – duque de Brunswick y conde Isouard, París 1858","“The Opera Game” · Morphy – Duke of Brunswick and Count Isouard, Paris 1858"
+EXH_SIEMPREVIVA,"«La Siempreviva» · Anderssen – Dufresne, Berlín 1852","“The Evergreen Game” · Anderssen – Dufresne, Berlin 1852"
+EXH_PERUANA,"«La Inmortal peruana» · Canal – N. N., Budapest 1934","“The Peruvian Immortal” · Canal – N. N., Budapest 1934"
+EXH_SIGLO,"«La partida del siglo» · D. Byrne – Fischer, Nueva York 1956","“The Game of the Century” · D. Byrne – Fischer, New York 1956"
+RUTA_T,"Tu ruta","Your path"
+RUTA_TRAMO_INICIO,"Primeros pasos","First steps"
+RUTA_TRAMO_TACTICA,"Táctica básica","Basic tactics"
+RUTA_TRAMO_CLUB,"Jugador de club","Club player"
+RUTA_TRAMO_AVANZADO,"Avanzado","Advanced"
+RUTA_TRAMO_EXPERTO,"Experto","Expert"
+RUTA_NIVEL_PARTIDAS,"Tu nivel: %d, por tus partidas.","Your rating: %d, from your games."
+RUTA_NIVEL_PUZZLES,"Tu nivel: %d, estimado por tus puzzles.","Your rating: %d, estimated from your puzzles."
+RUTA_NIVEL_INICIAL,"Nivel de partida: %d. Juega por el nivel en Rivales para afinarlo.","Starting rating: %d. Play rated games in Opponents to refine it."
+RUTA_SUBE,"Al llegar a %d pasas a «%s».","At %d you move on to “%s”."
+RUTA_AVANCE,"%d de %d pasos","%d of %d steps"
+RUTA_SIGUE,"Lo que sigue:","Up next:"
+RUTA_COMPLETA,"Tramo completo. Sube de nivel en Rivales para abrir el siguiente; mientras tanto:","Stage complete. Raise your rating in Opponents to open the next one; meanwhile:"
+RUTA_MENU,"Tu ruta  ·  %s","Your path  ·  %s"
+RUTA_P_LECCION,"Lección: %s","Lesson: %s"
+RUTA_P_FINAL,"Final: %s","Endgame: %s"
+RUTA_P_APERTURA,"Apertura: %s","Opening: %s"
+RUTA_P_PUZZLES,"%s: %d de %d puzzles","%s: %d of %d puzzles"
+RUTA_P_REFUERZO,"Tu punto débil: %s (aciertas el %d %%)","Your weak spot: %s (you solve %d%%)"
+RUTA_P_ERRORES,"Repasa tus errores: %d para hoy","Review your mistakes: %d due today"
+RUTA_P_LIBRE,"Puzzles a tu nivel","Puzzles at your level"
+MP_LICHESS,"Traer de lichess","Get from lichess"
+MP_LICHESS_PISTA,"Pega el enlace de un estudio o de una partida, o escribe un usuario","Paste a study or game link, or type a username"
+MP_LICHESS_TRAER,"Traer","Get"
+MP_LICHESS_BUSCANDO,"Trayendo de lichess…","Getting it from lichess…"
+MP_LICHESS_NO_ENTIENDO,"Eso no parece un enlace de lichess ni un nombre de usuario.","That does not look like a lichess link or a username."
+MP_LICHESS_FALLO,"No se pudo traer (código %d). Revisa el enlace y la conexión.","Could not get it (code %d). Check the link and your connection."
+MP_LICHESS_ESPERA,"lichess pide esperar un momento. Vuelve a intentarlo en un minuto.","lichess asks you to wait a moment. Try again in a minute."
+MP_LICHESS_NOTA,"Lo que traes queda solo en este PC, para tu uso. Los estudios son de sus autores.","What you bring stays on this PC, for your own use. Studies belong to their authors."
+PIEZA_1,"Peón","Pawn"
+PIEZA_2,"Caballo","Knight"
+PIEZA_3,"Alfil","Bishop"
+PIEZA_4,"Torre","Rook"
+PIEZA_5,"Dama","Queen"
+PIEZA_6,"Rey","King"
+MODO_JUEGO,"Modo","Mode"
+MODO_CLASICO,"Clásico","Classic"
+MODO_960,"Chess960","Chess960"
+MODO_CEREBRO,"Mano y cerebro","Hand and brain"
+MODO_ARMAGEDON,"Armagedón","Armageddon"
+MODO_NOTA_960,"Las piezas de la primera fila salen en una de 960 posiciones al azar. Lo demás no cambia.","The back-rank pieces start in one of 960 random setups. Everything else is the same."
+MODO_NOTA_CEREBRO_BOT,"Un bot de este mismo nivel hace de cerebro: te dice qué pieza mover y tú eliges cuál y adónde.","A bot of this same level is your brain: it names the piece and you choose which one and where."
+MODO_NOTA_CEREBRO_AMIGO,"En cada bando, uno dice la pieza y el otro elige cuál mover y adónde. Solo se puede mover esa pieza.","On each side, one names the piece and the other chooses which one to move and where. Only that piece may move."
+MODO_NOTA_ARMAGEDON,"Blancas con 5 minutos y negras con 4, sin incremento. Si hay tablas, ganan las negras.","White gets 5 minutes and Black 4, no increment. A draw counts as a win for Black."
+VENTAJA,"Ventaja para ti","Odds for you"
+VENTAJA_NINGUNA,"Ninguna","None"
+VENTAJA_PEON,"El bot sale sin un peón","The bot starts a pawn down"
+VENTAJA_CABALLO,"El bot sale sin un caballo","The bot starts a knight down"
+VENTAJA_TORRE,"El bot sale sin una torre","The bot starts a rook down"
+VENTAJA_DAMA,"El bot sale sin la dama","The bot starts without its queen"
+VENTAJA_TIEMPO,"El bot tiene la mitad del tiempo","The bot gets half the time"
+RELOJ_SUMA,"Los segundos por jugada","Seconds per move"
+RELOJ_FISCHER,"Incremento (se suman)","Increment (added)"
+RELOJ_BRONSTEIN,"Bronstein","Bronstein"
+RELOJ_RETRASO,"Retraso simple","Simple delay"
+RELOJ_NOTA_BRONSTEIN,"Bronstein: tras mover se te devuelve lo que gastaste, hasta esos segundos. Nunca ganas tiempo.","Bronstein: after moving you get back what you spent, up to those seconds. You never gain time."
+RELOJ_NOTA_RETRASO,"Retraso: en cada jugada el reloj espera esos segundos antes de empezar a correr.","Delay: on every move the clock waits those seconds before it starts running."
+ROTULO_960,"Chess960 · posición %d","Chess960 · position %d"
+ROTULO_ARMAGEDON,"Armagedón: si hay tablas, ganan las negras","Armageddon: a draw is a win for Black"
+ROTULO_VENTAJA,"Ventaja: %s","Odds: %s"
+FIN_ARMAGEDON,"Armagedón: las tablas valen como victoria de las negras","Armageddon: the draw counts as a win for Black"
+CEREBRO_ELIGE_BLANCAS,"Cerebro de las blancas: di la pieza","White's brain: name the piece"
+CEREBRO_ELIGE_NEGRAS,"Cerebro de las negras: di la pieza","Black's brain: name the piece"
+CEREBRO_PENSANDO,"El cerebro piensa…","The brain is thinking…"
+CEREBRO_ESPERA,"Juega el rival","Opponent to move"
+CEREBRO_SIN_MOTOR,"El cerebro se quedó sin motor: mueve la pieza que quieras.","The brain lost its engine: move any piece you like."
+MOTOR_CAIDO,"El motor de ajedrez se cerró y no volvió a arrancar. Puedes seguir moviendo tú los dos bandos (ya no cuenta para el nivel) o volver al menú: la partida queda guardada.","The chess engine closed and would not restart. You can keep moving both sides yourself (it no longer counts for your rating) or go back to the menu: the game is saved."
+SIN_RIVAL,"Tablero libre","Free board"
+CEREBRO_DICE,"El cerebro dice: %s","The brain says: %s"
+BJ_BOTON,"Bot Juan · juega como tú","Bot Juan · plays like you"
+BJ_DESC,"Un rival hecho con tus partidas: tus aperturas y tu manera de jugar, a tu nivel.","A rival built from your games: your openings and your way of playing, at your level."
+BJ_LLEVA,"Lleva %d partidas tuyas · parecido fiable al %d %%","Built from %d of your games · likeness %d%% reliable"
+BJ_POCAS,"Con pocas partidas es solo un bot de tu nivel con tus aperturas; el parecido es fiable desde %d.","With few games it is just a bot at your level with your openings; the likeness is reliable from %d on."
+BJ_FIABLE,"Ya tiene partidas de sobra: escoge entre las jugadas naturales la que más se te parece.","It has plenty of games now: among the natural moves it picks the one most like yours."
+BJ_CAPTURAS,"Capturas: %d %% de tus jugadas (%s)","Captures: %d%% of your moves (%s)"
+BJ_JAQUES,"Jaques: %d %% (%s)","Checks: %d%% (%s)"
+BJ_ENROQUE,"Enroque corto en el %d %% de las partidas, largo en el %d %%","Short castling in %d%% of games, long in %d%%"
+BJ_PRIMERA,"Con blancas sueles abrir con %s","As White you usually open with %s"
+BJ_MAS,"más de lo normal","more than usual"
+BJ_MENOS,"menos de lo normal","less than usual"
+BJ_IGUAL,"lo normal","about usual"
+BJ_USUARIOS,"Tus usuarios de lichess o chess.com, con comas","Your lichess or chess.com usernames, comma separated"
+BJ_USUARIOS_AYUDA,"Sirve para saber cuáles de las partidas importadas son tuyas. No sale de este PC.","Used to tell which imported games are yours. It never leaves this PC."
+BJ_TRAER,"Traer mis partidas (PGN)","Add my games (PGN)"
+BJ_TRAIDAS,"Entraron %d partidas; %d son tuyas.","%d games came in; %d are yours."
+BJ_FALTA_USUARIO,"Escribe arriba tu usuario para que las reconozca.","Type your username above so they are recognised."
+BJ_EXIGENTE,"+100","+100"
+BJ_EXIGENTE_AYUDA,"Que me exija: Bot Juan juega 100 puntos por encima de tu nivel.","Push me: Bot Juan plays 100 points above your level."
+BJ_JUGAR,"Jugar contra Bot Juan (amistosa)","Play Bot Juan (friendly)"
+AJ_VOZ_JUAN,"Mi voz está verificada (solo Bot Juan)","My voice is verified (Bot Juan only)"
+AJ_VOZ_JUAN_AYUDA,"Enciéndelo solo cuando tu voz propia quede verificada. Apagado, Bot Juan habla con una voz de reemplazo.","Turn it on only once your own voice is verified. When off, Bot Juan speaks with a stand-in voice."
+RIV_BOT_JUAN_DESC,"Tus aperturas y tu manera de jugar, a tu nivel.","Your openings and your way of playing, at your level."
+RIV_BOT_JUAN_SALUDO,"Juego como tú. A ver quién se conoce mejor.","I play like you. Let us see who knows whom better."
+RIV_BOT_JUAN_OTRA_VEZ,"Otra vez tú contra ti. Vamos.","You against yourself again. Let us go."
+RIV_BOT_JUAN_JAQUE,"Jaque. Esto lo aprendí de ti.","Check. I learned this from you."
+RIV_BOT_JUAN_CAPTURA,"Esa la habrías tomado tú también.","You would have taken that one too."
+RIV_BOT_JUAN_GANA,"Gané yo… o sea, ganaste tú.","I won… which means you did."
+RIV_BOT_JUAN_PIERDE,"Bien jugado. Tomo nota para la próxima.","Well played. I am taking notes for next time."
+RIV_BOT_JUAN_TABLAS,"Tablas. Era de esperarse entre iguales.","A draw. To be expected between equals."
+RIV_NIVEL_MEDIDO,"Nivel medido: %s","Measured rating: %s"
+RIV_NIVEL_MEDIDO_AYUDA,"Medido en %d partidas contra Stockfish limitado. Es la escala de Stockfish, no el Elo de ningún sitio ni federación; el ± es el margen de error.","Measured over %d games against strength-limited Stockfish. This is Stockfish's scale, not the rating of any site or federation; the ± is the margin of error."
+NIVEL_MEDIDO,"Fuerza medida: %s","Measured strength: %s"
+NIVEL_SIN_MEDIDA,"Stockfish sin límite: fuera de la escala","Unlimited Stockfish: off the scale"
+NIVEL_MEDIDO_AYUDA,"Medida en un torneo contra Stockfish limitado (su escala, no el Elo de personas). El ± es el margen de error; ≈ quiere decir estimado, por debajo de lo que esa escala alcanza.","Measured in a tournament against strength-limited Stockfish (its scale, not human Elo). The ± is the margin of error; ≈ means estimated, below what that scale reaches."
+ANALISIS_CORTADO,"El motor se cerró y la revisión quedó a medias. Vuelve a abrirla para repetirla.","The engine closed and the review was left unfinished. Open it again to redo it."
+PISTA_MOVER,"Arrastra la pieza, o haz clic en ella y después en la casilla","Drag the piece, or click it and then click the square"
+PISTA_MOVER_MANDO,"Flechas o cruceta: mover el cursor · Intro o ✕: elegir pieza y casilla · Esc o ○: soltar","Arrows or D-pad: move the cursor · Enter or ✕: pick piece and square · Esc or ○: let go"
+NIVEL_DEL_BOT,Nivel del bot: %d de %d,Bot level: %d of %d
+JUEGO_CON,Juego con,I play
+BLANCAS,Blancas,White
+NEGRAS,Negras,Black
+AL_AZAR,Al azar,Random
+RITMO,Ritmo,Time control
+SIN_RELOJ,Sin reloj,No clock
+JUGAR_CONTRA_BOT,Jugar contra el bot,Play the bot
+JUGAR_CON_AMIGO,Jugar con un amigo en este PC,Play a friend on this PC
+TABLERO,Tablero,Board
+PIEZAS,Piezas,Pieces
+MODO_SOBRIO,Modo sobrio (sin efectos),Plain mode (no effects)
+SALIR,Salir,Quit
+DESHACER,Deshacer,Undo
+RECLAMAR_TABLAS,Reclamar tablas,Claim draw
+GIRAR,Girar tablero,Flip board
+RENDIRSE,Rendirse,Resign
+MENU,Menú,Menu
+REVISAR_PARTIDA,Revisar partida,Review game
+REVANCHA,Revancha,Rematch
+BOT_NIVEL,Bot nivel %d,Bot level %d
+JUGADOR,Jugador,Player
+JUGADOR_2,Jugador 2,Player 2
+BOT_PIENSA,El bot está pensando…,The bot is thinking…
+MUEVEN_BLANCAS,Mueven las blancas,White to move
+MUEVEN_NEGRAS,Mueven las negras,Black to move
+GANAN_BLANCAS,Ganan las blancas,White wins
+GANAN_NEGRAS,Ganan las negras,Black wins
+TABLAS,Tablas,Draw
+FIN_1,Jaque mate,Checkmate
+FIN_2,Rey ahogado,Stalemate
+FIN_3,Material insuficiente,Insufficient material
+FIN_4,La posición se repitió cinco veces,Fivefold repetition
+FIN_5,Setenta y cinco jugadas sin capturas ni peones,Seventy-five-move rule
+FIN_6,La posición se repitió tres veces,Threefold repetition
+FIN_7,Cincuenta jugadas sin capturas ni peones,Fifty-move rule
+FIN_8,De común acuerdo,By agreement
+FIN_9,Por rendición,By resignation
+FIN_10,Por tiempo,On time
+FIN_11,Se acabó el tiempo pero al rival solo le queda el rey,Time ran out but the opponent has a bare king
+REVISION,Revisión de la partida,Game review
+ANALIZANDO,Analizando con el motor…,Analysing with the engine…
+SIN_MOTOR,No se encontró el motor: no se puede revisar,Engine not found: review unavailable
+PRECISION,Precisión — blancas %.1f · negras %.1f,Accuracy — White %.1f · Black %.1f
+DETALLE_GANAR,Probabilidad de ganar: %.0f %% → %.0f %%,Winning chances: %.0f %% → %.0f %%
+ERA_MEJOR,Era mejor %s,Better was %s
+CLASE_LIBRO,Libro,Book
+CLASE_FORZADA,Forzada,Forced
+CLASE_BRILLANTE,Brillante,Brilliant
+CLASE_GRAN_JUGADA,Gran jugada,Great move
+CLASE_MEJOR,La mejor,Best
+CLASE_EXCELENTE,Excelente,Excellent
+CLASE_BUENA,Buena,Good
+CLASE_IMPRECISION,Imprecisión,Inaccuracy
+CLASE_ERROR,Error,Mistake
+CLASE_ERROR_GRAVE,Error grave,Blunder
+CLASE_OPORTUNIDAD_PERDIDA,Oportunidad perdida,Miss
+JUGAR,Jugar,Play
+CONTINUAR_PARTIDA,Continuar la partida,Continue game
+PARTIDA_NUEVA,Partida nueva,New game
+APRENDER,Aprender,Learn
+MIS_PARTIDAS,Mis partidas,My games
+AJUSTES,Ajustes,Settings
+VOLVER,Volver,Back
+EMPEZAR,Empezar,Start
+CONTRA_EL_BOT,Contra el bot,Against the bot
+CON_UN_AMIGO,Con un amigo en este PC,With a friend on this PC
+RITMO_BALA,bala,bullet
+RITMO_RELAMPAGO,relámpago,blitz
+RITMO_RAPIDA,rápida,rapid
+RITMO_CLASICA,clásica,classical
+TRAMO_1,principiante,beginner
+TRAMO_2,jugador de club,club player
+TRAMO_3,fuerte,strong
+TRAMO_4,maestro,master
+AJ_SONIDO,Sonido,Sound
+AJ_VOLUMEN,Volumen general,Master volume
+AJ_VOLUMEN_EFECTOS,Efectos del tablero,Board sounds
+AJ_VOLUMEN_MUSICA,Música,Music
+AJ_SILENCIAR_SIN_FOCO,Bajar el sonido cuando la ventana está en segundo plano,Fade the sound when the window is in the background
+AJ_TABLERO_Y_PIEZAS,Tablero y piezas,Board and pieces
+TABLERO_NOGAL,Nogal,Walnut
+TABLERO_TORNEO,Verde de torneo,Tournament green
+TABLERO_MARMOL,Mármol,Marble
+TABLERO_PIZARRA,Pizarra,Slate
+PIEZAS_CHESSNUT,Chessnut (clásicas),Chessnut (classic)
+PIEZAS_RHOSGFX,RhosGFX (redondeadas),RhosGFX (rounded)
+PIEZAS_FANTASY,Fantasy (de fantasía),Fantasy
+PIEZAS_CELTIC,Celtic (celtas),Celtic
+PIEZAS_SPATIAL,Spatial (con volumen),Spatial (shaded)
+AJ_COORDENADAS,Mostrar letras y números en el borde,Show coordinates on the border
+AJ_DESTINOS,Marcar a dónde puede ir la pieza elegida,Show where the selected piece can go
+AJ_LETRAS_ES,"Jugadas con letras en español (C, A, T, D, R)","Moves with Spanish letters (C, A, T, D, R)"
+AJ_MOVIMIENTO,Movimiento y efectos,Motion and effects
+AJ_VELOCIDAD,Velocidad de las piezas,Piece speed
+VEL_NINGUNA,Sin animación,None
+VEL_LENTA,Lenta,Slow
+VEL_NORMAL,Normal,Normal
+VEL_RAPIDA,Rápida,Fast
+AJ_GIRO_AUTO,Girar el tablero solo al jugar con un amigo,Flip the board automatically when playing a friend
+AJ_CONFIRMAR_RENDICION,Preguntar antes de rendirse,Ask before resigning
+AJ_PANTALLA,Pantalla e idioma,Display and language
+AJ_IDIOMA,Idioma,Language
+AJ_PANTALLA_COMPLETA,Pantalla completa (F11),Full screen (F11)
+AJ_ESCALA,Tamaño de la interfaz,Interface size
+AJ_RESTABLECER,Restablecer los valores iniciales,Reset to defaults
+AJ_NO_SE_GUARDO,No se pudo guardar en el disco: el cambio vale solo hasta cerrar el programa.,Could not save to disk: the change lasts only until you close the program.
+OFRECER_TABLAS,Ofrecer tablas,Offer draw
+TABLAS_OFRECEN_BLANCAS,Las blancas ofrecen tablas. ¿Aceptan las negras?,White offers a draw. Does Black accept?
+TABLAS_OFRECEN_NEGRAS,Las negras ofrecen tablas. ¿Aceptan las blancas?,Black offers a draw. Does White accept?
+ACEPTAR,Aceptar,Accept
+RECHAZAR,Rechazar,Decline
+BOT_RECHAZA_TABLAS,El bot rechaza las tablas.,The bot declines the draw.
+TABLAS_RECHAZADAS,Tablas rechazadas.,Draw declined.
+PREGUNTA_RENDIRSE,¿Seguro que quieres rendirte?,Are you sure you want to resign?
+SI_RENDIRME,"Sí, me rindo","Yes, resign"
+SEGUIR_JUGANDO,Seguir jugando,Keep playing
+ESCRIBE_JUGADA,Escribe una jugada: Cf3 + Intro,Type a move: Nf3 + Enter
+ESCRIBE_JUGADA_AYUDA,"Escribe tu jugada y pulsa Intro. Valen Cf3, Nf3 o g1f3.","Type your move and press Enter. Nf3 or g1f3 both work."
+JUGADA_NO_VALIDA,«%s» no es una jugada legal aquí.,“%s” is not a legal move here.
+PARTIDA_REANUDADA,Partida reanudada.,Game resumed.
+MP_VACIO,Todavía no hay partidas guardadas. Juega una o importa un PGN de lichess o chess.com.,No saved games yet. Play one or import a PGN from lichess or chess.com.
+MP_IMPORTAR,Importar PGN…,Import PGN…
+MP_ABRIR_CARPETA,Abrir la carpeta,Open folder
+MP_JUGADAS,Jugadas: %d,Moves: %d
+MP_IMPORTADAS,Partidas importadas: %d.,Games imported: %d.
+MP_IMPORTADAS_CON_ERRORES,Partidas importadas: %d. No se pudieron leer: %d.,Games imported: %d. Could not be read: %d.
+NO_SE_PUDO_GUARDAR,"No se pudo guardar la partida: revisa el espacio en disco.","Could not save the game: check your disk space."
+APR_RACHA,"Días seguidos: %d (mejor racha: %d)","Days in a row: %d (best streak: %d)"
+APR_NIVEL,"Nivel de puzzles: %d","Puzzle rating: %d"
+APR_LOGROS,"Logros: %d de %d","Achievements: %d of %d"
+APR_DIARIO_T,"Puzzle del día","Daily puzzle"
+APR_DIARIO_D,"Uno nuevo cada día. Hazlo y mantén viva tu racha.","A new one every day. Solve it and keep your streak alive."
+APR_DIARIO_HECHO,"Hecho hoy","Done today"
+APR_DIARIO_PENDIENTE,"Te está esperando","Waiting for you"
+APR_PUZZLES_T,"Puzzles","Puzzles"
+APR_PUZZLES_D,"Táctica a tu nivel: sube cuando aciertas y baja cuando fallas. Elige un tema si quieres.","Tactics at your level: it rises when you solve and drops when you miss. Pick a theme if you like."
+APR_RESUELTOS,"Resueltos: %d","Solved: %d"
+APR_APERTURAS_T,"Aperturas","Openings"
+APR_APERTURAS_D,"%d aperturas con su idea. Míralas y practícalas de memoria.","%d openings with their idea. Watch them and practise them from memory."
+APR_PARA_HOY,"Para hoy: %d","Due today: %d"
+APR_APRENDIDAS,"Aprendidas: %d","Learned: %d"
+APR_ERRORES_T,"Tus errores","Your mistakes"
+APR_ERRORES_D,"Las jugadas que fallaste en tus partidas revisadas, convertidas en ejercicios.","The moves you got wrong in your reviewed games, turned into exercises."
+APR_LECCIONES_T,"Lecciones","Lessons"
+APR_LECCIONES_D,"Ideas básicas explicadas paso a paso sobre el tablero.","Basic ideas explained step by step on the board."
+APR_FINALES_T,"Finales","Endgames"
+APR_FINALES_D,"Finales clásicos contra un rival que no falla.","Classic endgames against an opponent that never slips."
+APR_DE,"%d de %d","%d of %d"
+APR_ABRIR,"Abrir","Open"
+LOGRO_GANADO,"Logro: %s","Achievement: %s"
+PZ_TEMA,"Tema","Theme"
+PZ_MUEVEN_BLANCAS,"Juegan blancas. Encuentra la mejor jugada.","White to play. Find the best move."
+PZ_MUEVEN_NEGRAS,"Juegan negras. Encuentra la mejor jugada.","Black to play. Find the best move."
+PZ_BIEN,"¡Bien! Sigue.","Good! Keep going."
+PZ_MAL,"No es esa. Prueba otra vez.","Not that one. Try again."
+PZ_RESUELTO,"¡Resuelto!","Solved!"
+PZ_RESUELTO_CON_AYUDA,"Resuelto, pero no a la primera.","Solved, but not at the first try."
+PZ_PISTA,"Pista","Hint"
+PZ_SOLUCION,"Ver solución","Show solution"
+PZ_SIGUIENTE,"Siguiente","Next"
+PZ_POR_QUE,"¿Por qué?","Why?"
+PZ_OTRA_RESPUESTA,"Otra respuesta del rival","Another reply"
+PZ_REVISAR_INTENTO,"Revisar mi intento","Review my attempt"
+PZ_SIN_OTRA_RESPUESTA,"El rival no tiene otra respuesta legal.","Your opponent has no other legal reply."
+PZ_RIVAL_PUEDE,"El rival también puede jugar %s.","Your opponent can also play %s."
+PZ_VARIANTE_NO_DISPONIBLE,"El análisis de la variante no está disponible.","Analysis of this line is unavailable."
+RUTA_OBJETIVO_TACTICA,"Entrena este patrón (%s): encuentra la amenaza y comprueba la mejor defensa del rival.","Practice this pattern (%s): find the threat and check your opponent's strongest defence."
+RUTA_OBJETIVO_ERRORES,"Vuelve a una posición de tu partida, encuentra qué pasó por alto tu jugada y ensaya una respuesta.","Revisit a position from your game, find what your move overlooked, and practice a reply."
+RUTA_OBJETIVO_LIBRE,"Entrena con posiciones de tu nivel y revisa cómo responde el rival en cada solución.","Practice positions at your level and review how your opponent replies in each solution."
+PZ_TU_NIVEL,"Tu nivel: %d","Your rating: %d"
+PZ_NIVEL_PUZZLE,"Nivel del puzzle: %d","Puzzle rating: %d"
+PZ_SEGUIDOS,"Aciertos seguidos: %d","Solved in a row: %d"
+PZ_TEMAS_DE,"Temas: %s","Themes: %s"
+PZ_DIARIO_YA,"Ya resolviste el puzzle de hoy. Puedes repasarlo; mañana hay otro.","You already solved today's puzzle. You can replay it; a new one comes tomorrow."
+PZ_SIN_ERRORES,"No tienes errores para repasar hoy. Revisa una de tus partidas y tus fallos aparecerán aquí.","No mistakes to review today. Review one of your games and your slips will show up here."
+PZ_SIN_DATOS,"No se encontraron puzzles.","No puzzles found."
+PZ_ERROR_JUGASTE,"En tu partida jugaste %s. Encuentra algo mejor.","In your game you played %s. Find something better."
+APE_BUSCAR,"Buscar apertura…","Search opening…"
+APE_VER,"Ver la línea","Watch the line"
+APE_ALTERNATIVA,"Otra línea","Alternate line"
+APE_OIR_IDEA,"Oír el plan","Hear the plan"
+APE_CONTRA_BOT,"Jugar contra el bot","Play the bot"
+APE_GUIA,"Línea explicada","Guided line"
+APE_SIGUIENTE,"Siguiente jugada","Next move"
+APE_GUIA_LISTA,"Repite la línea o juega desde la posición final contra el bot.","Practise the line or play the bot from the final position."
+APE_RAMA_LISTA,"Vuelve a la línea principal para repasar el plan.","Return to the main line to review the plan."
+APE_PRACTICAR,"Practicar","Practise"
+APE_REPASAR_HOY,"Repasar hoy (%d)","Review today (%d)"
+APE_BANDO_BLANCAS,"Se practica con blancas","Practised as White"
+APE_BANDO_NEGRAS,"Se practica con negras","Practised as Black"
+APE_TOCA,"toca hoy","due today"
+APE_TU_TURNO,"Tu turno: haz la jugada de esta línea.","Your turn: play the move of this line."
+APE_NO_ES,"Esa no es la jugada de esta línea. Mira la casilla marcada.","That is not the move of this line. Look at the marked square."
+APE_LOGRADA,"¡Línea completa de memoria! Vuelve a repasarla en %d días.","Whole line from memory! Review it again in %d days."
+APE_CON_FALLOS,"Línea completa, con fallos. Mañana la repasas otra vez.","Line complete, with slips. Review it again tomorrow."
+LEC_PASO,"Paso %d de %d","Step %d of %d"
+LEC_SIGUIENTE,"Siguiente","Next"
+LEC_VER_CONTINUACION,"Ver continuación","Show follow-up"
+LEC_VER_INTENTO,"Ver otro intento","Show another try"
+LEC_JUEGA,"Haz la jugada en el tablero.","Play the move on the board."
+LEC_BIEN,"¡Bien!","Well done!"
+LEC_OTRA,"No es esa. Vuelve a leer el texto e inténtalo de nuevo.","Not that one. Read the text again and try once more."
+LEC_TERMINADA,"Lección terminada. Elige otra en la lista.","Lesson finished. Pick another one from the list."
+FINAL_REINICIAR,"Empezar de nuevo","Start again"
+FINAL_META_GANAR,"Meta: dar mate.","Goal: checkmate."
+FINAL_META_TABLAS,"Meta: hacer tablas.","Goal: hold the draw."
+FINAL_TU_TURNO,"Tu turno.","Your move."
+FINAL_PIENSA,"El rival piensa…","The opponent is thinking…"
+FINAL_LOGRADO,"¡Logrado!","Achieved!"
+FINAL_FALLADO_GANAR,"La victoria se escapó: son tablas. Inténtalo otra vez.","The win slipped away: it is a draw. Try again."
+FINAL_FALLADO_TABLAS,"La posición ya está perdida. Inténtalo otra vez.","The position is already lost. Try again."
+FINAL_SIN_MOTOR,"Falta el motor: sin él no se pueden practicar los finales.","The engine is missing: endgames cannot be practised without it."
+FINAL_SYZYGY_SI,"Tablas Syzygy instaladas: el rival juega perfecto.","Syzygy tablebases installed: the opponent plays perfectly."
+FINAL_SYZYGY_NO,"El rival es el motor a toda su fuerza. Con las tablas Syzygy (descarga opcional, tools/bajar_syzygy.py) juega perfecto.","The opponent is the engine at full strength. With Syzygy tablebases (optional download, tools/bajar_syzygy.py) it plays perfectly."
+REV_ERRORES_BLANCAS,"Practicar errores de blancas","Practise White's mistakes"
+REV_ERRORES_NEGRAS,"Practicar errores de negras","Practise Black's mistakes"
+REV_ERRORES_GUARDADOS,"Errores nuevos en «Tus errores»: %d","New mistakes in “Your mistakes”: %d"
+FINAL_MOTOR_CAIDO,"El motor no respondió. Pulsa «Empezar de nuevo» para intentarlo otra vez.","The engine did not answer. Press “Start again” to retry."
+REV_REJUGAR,"Rejugar desde aquí contra el bot","Replay from here against the bot"
+REV_MOMENTOS,"Momentos clave: %d  ▶","Key moments: %d  ▶"
+REV_MOMENTO,"Momento clave %d de %d  ▶","Key moment %d of %d  ▶"
+REV_MOMENTO_NINGUNO,"Sin momentos clave","No key moments"
+AJ_NARRADOR_T,"Narrador y voz","Narrator and voice"
+NAR_MATE_0,"¡Mate! %s y se acabó.","Checkmate! %s and it is all over."
+NAR_MATE_1,"%s. Al rey no le queda adónde ir.","%s. The king has nowhere left to go."
+NAR_MATE_2,"Se terminó: %s es mate.","That is that: %s is mate."
+NAR_PROMOCION_0,"%s: todo peón llega.","%s: every pawn arrives."
+NAR_PROMOCION_1,"El peón alcanzó la última fila con %s.","The pawn reached the last rank with %s."
+NAR_DAMA_0,"%s, y cae la dama.","%s, and the queen falls."
+NAR_DAMA_1,"Una dama sale del tablero tras %s.","A queen leaves the board after %s."
+NAR_DAMA_2,"%s: la pieza más fuerte ya no está.","%s: the strongest piece is gone."
+NAR_ENROQUE_0,"%s: el rey busca refugio.","%s: the king looks for shelter."
+NAR_ENROQUE_1,"Rey a cubierto y torre al juego con %s.","King tucked away and rook in play with %s."
+NAR_ENROQUE_2,"%s. Ahora la torre también juega.","%s. Now the rook joins the game too."
+NAR_APERTURA_0,"Esto ya tiene nombre: %s.","This has a name: %s."
+NAR_APERTURA_1,"Terreno conocido: %s.","Known ground: %s."
+NAR_APERTURA_2,"Se reconoce la posición: %s.","A familiar position: %s."
+NAR_JAQUE_0,"Jaque con %s. El rey tiene que responder.","Check with %s. The king must answer."
+NAR_JAQUE_1,"%s, y el rey se incomoda.","%s, and the king grows uneasy."
+NAR_JAQUE_2,"%s. Ese jaque hay que atenderlo.","%s. That check has to be dealt with."
+NAR_REV_BRILLANTE_0,"¡Qué jugada! %s entrega material y la posición lo aguanta.","What a move! %s gives up material and the position holds."
+NAR_REV_BRILLANTE_1,"%s: un sacrificio que el motor aprueba.","%s: a sacrifice the engine approves of."
+NAR_REV_GRAN_JUGADA_0,"%s era la única jugada que sostenía la posición.","%s was the only move that held the position."
+NAR_REV_GRAN_JUGADA_1,"Había un solo camino y era %s.","There was only one way and it was %s."
+NAR_REV_ERROR_GRAVE_0,"Aquí cambia la partida: %s deja escapar mucho.","Here the game turns: %s lets a lot slip."
+NAR_REV_ERROR_GRAVE_1,"%s es el tropiezo que el rival esperaba.","%s is the slip the opponent was waiting for."
+NAR_REV_OPORTUNIDAD_PERDIDA_0,"El rival acababa de fallar, pero %s lo perdona.","The opponent had just slipped, but %s lets it go."
+NAR_REV_OPORTUNIDAD_PERDIDA_1,"Había premio y %s no lo recoge.","There was a prize and %s leaves it on the table."
+NAR_REV_MATE_0,"%s, y mate. Así se cierra una partida.","%s, and mate. That is how you finish a game."
+NAR_CRO_APERTURA,"%s.","%s."
+NAR_CRO_VUELCO,"El momento que más pesó fue %s %s: las blancas pasaron de %d %% a %d %% de probabilidad de ganar.","The moment that weighed most was %s %s: White went from %d %% to %d %% winning chances."
+NAR_CRO_PAREJA,"Fue una partida sin grandes vuelcos.","It was a game without big swings."
+TAR_BOTON,"Tarjeta","Card"
+TAR_PRECISION,"Precisión","Accuracy"
+TAR_MOMENTO,"Momento clave","Key moment"
+TAR_SIN_MOMENTO,"Partida pareja, sin grandes vuelcos","An even game, no big swings"
+TAR_BLANCAS_PASAN,"Blancas: de %d %% a %d %% de probabilidad de ganar","White: from %d %% to %d %% winning chances"
+TAR_HEROE,"Pieza héroe","Hero piece"
+TAR_HEROE_CAPTURA,"%s: capturó %s de material.","%s: captured %s of material."
+TAR_HEROE_CAPTURA_Y_MATE,"%s: capturó %s de material y jugó el mate.","%s: captured %s of material and played the mate."
+TAR_PUNTO,"1 punto","1 point"
+TAR_PUNTOS,"%d puntos","%d points"
+TAR_HEROE_MATE,"%s: jugó el mate.","%s: played the mate."
+TAR_PIEZA_1_0,"Peón blanco","White pawn"
+TAR_PIEZA_2_0,"Caballo blanco","White knight"
+TAR_PIEZA_3_0,"Alfil blanco","White bishop"
+TAR_PIEZA_4_0,"Torre blanca","White rook"
+TAR_PIEZA_5_0,"Dama blanca","White queen"
+TAR_PIEZA_6_0,"Rey blanco","White king"
+TAR_PIEZA_1_1,"Peón negro","Black pawn"
+TAR_PIEZA_2_1,"Caballo negro","Black knight"
+TAR_PIEZA_3_1,"Alfil negro","Black bishop"
+TAR_PIEZA_4_1,"Torre negra","Black rook"
+TAR_PIEZA_5_1,"Dama negra","Black queen"
+TAR_PIEZA_6_1,"Rey negro","Black king"
+TAR_GUARDAR_IMAGEN,"Guardar como imagen","Save as image"
+TAR_EXPORTAR_GIF,"Exportar el mejor momento (GIF)","Export the best moment (GIF)"
+TAR_ABRIR_CARPETA,"Abrir la carpeta","Open folder"
+TAR_CERRAR,"Cerrar","Close"
+TAR_EN_ALBUM,"Esta tarjeta ya quedó en tu álbum (Mis partidas → Álbum).","This card is already in your album (My games → Album)."
+TAR_GUARDADO_EN,"Guardado en %s","Saved to %s"
+TAR_NO_SE_PUDO,"No se pudo guardar el archivo.","The file could not be saved."
+TAR_GRABANDO,"Grabando el momento…","Recording the moment…"
+TAR_PREPARANDO_GIF,"Preparando el GIF… %d %%","Building the GIF… %d %%"
+ALBUM,"Álbum","Album"
+ALBUM_VACIO,"Todavía no hay tarjetas. Revisa una partida y su tarjeta aparecerá aquí.","No cards yet. Review a game and its card will show up here."
+ALBUM_QUITAR,"Quitar del álbum","Remove from album"
+AJ_VOLUMEN_VOZ,"Volumen de la voz","Voice volume"
+AJ_VOZ_NARRADOR,"Voz del narrador","Narrator's voice"
+AJ_VOZ_PROBAR,"Probar la voz","Test the voice"
+AJ_VOZ_PRUEBA,"Todo peón llega. Así suena el narrador de OCTAVA.","Every pawn arrives. This is how the OCTAVA narrator sounds."
+ENT_PREGUNTA,"Pregúntale al entrenador por esta jugada…","Ask the coach about this move…"
+ENT_PENSANDO,"El entrenador lo piensa…","The coach is thinking…"
+ENT_NO_SE,"Con lo que sé de esta jugada no puedo responder eso.","With what I know about this move I cannot answer that."
+AJ_HABLAR,"Comentarios (mando general)","Commentary (master control)"
+AJ_HABLAR_NOTA,"Vale para todo lo de abajo y es lo mismo que cambia el botón de voz de la partida.","Applies to everything below; it is what the voice button in the game changes."
+AJ_HABLAR_RIVAL,"El rival y sus frases","The opponent and their lines"
+AJ_HABLAR_NARRADOR,"Narrador (comentarista)","Narrator (commentator)"
+AJ_HABLAR_CALIDAD,"Entrenador en la partida: «buena jugada», «error»","Coach during the game: “good move”, “mistake”"
+AJ_HABLAR_CALIDAD_NOTA,"Es ayuda: de fábrica va apagado. Si lo enciendes, vale solo en partidas de práctica contra el bot (nunca en las que cuentan para tu nivel) y la partida lo avisa en pantalla.","This is help: it is off by default. If you turn it on it only works in practice games against the bot (never in rated ones) and the game says so on screen."
+AJ_HABLAR_POR_QUE,"El «¿por qué?»","The “why?”"
+HABLAR_2,"Voz y texto","Voice and text"
+HABLAR_1,"Solo texto","Text only"
+HABLAR_0,"Silencio total","Total silence"
+HABLAR_CORTO_2,"Voz y texto","Voice + text"
+HABLAR_CORTO_1,"Solo texto","Text only"
+HABLAR_CORTO_0,"Apagado","Off"
+HABLAR_AYUDA,"Cambia entre voz y texto, solo texto y silencio total","Switches between voice and text, text only and total silence"
+AYUDA_ACTIVA,"CON AYUDA DEL ENTRENADOR  ·  esta partida no cuenta para tu nivel","COACH HELP IS ON  ·  this game does not count for your rating"
+CAL_MEJOR,"%s: la mejor jugada.","%s: the best move."
+CAL_BUENA,"%s: buena jugada.","%s: good move."
+CAL_IMPRECISION,"%s es una imprecisión.","%s is an inaccuracy."
+CAL_ERROR,"%s es un error.","%s is a mistake."
+CAL_ERROR_GRAVE,"%s es un error grave.","%s is a blunder."
+MENU_ENTRENADOR,"Con entrenador (ayuda: avisa la calidad de tus jugadas)","With coach (help: rates each of your moves)"
+RIVALES,"Rivales","Rivals"
+RIV_TITULO,"La escalera","The ladder"
+RIV_LEMA,"Doce rivales, del que apenas empieza a la maestra. Juega contra quien quieras: al ganar te llevas sellos y tableros, nunca ventajas.","Twelve rivals, from the beginner to the master. Play anyone you like: winning earns seals and boards, never advantages."
+RIV_MI_NIVEL,"Tu nivel (%s)","Your rating (%s)"
+RIV_UBICACION,"Partida de ubicación %d de %d: el número todavía se mueve mucho.","Placement game %d of %d: the number still moves a lot."
+RIV_PROVISIONAL,"Provisional · %d partidas con clasificación","Provisional · %d rated games"
+RIV_PARTIDAS,"%d partidas con clasificación","%d rated games"
+RIV_A_TU_NIVEL,"A tu nivel","Your level"
+RIV_RETO,"Reto","Challenge"
+RIV_VENCIDO,"★ Vencido","★ Beaten"
+RIV_NIVEL_APROX,"Nivel aproximado: %d","Approximate rating: %d"
+RIV_MARCADOR,"Ganaste %d · Perdiste %d · Tablas %d","Won %d · Lost %d · Drawn %d"
+RIV_SIN_PARTIDAS,"Todavía no han jugado.","You have not played each other yet."
+RIV_PREMIO,"Premio al vencer por el nivel: tablero «%s»","Prize for a rated win: “%s” board"
+RIV_PREMIO_TUYO,"Ya ganaste su premio: tablero «%s»","You already won the prize: “%s” board"
+RIV_PREMIO_GANADO,"Premio: tablero «%s» (está en Ajustes)","Prize: “%s” board (find it in Settings)"
+RIV_NOTA_CLASIFICADA,"Por el nivel: color al azar, sin deshacer y sin ninguna ayuda.","Rated: random colour, no takebacks and no help of any kind."
+RIV_JUGAR_CLASIFICADA,"Jugar por el nivel","Play a rated game"
+RIV_JUGAR_AMISTOSA,"Amistosa (no cuenta)","Friendly (unrated)"
+PARTIDA_CLASIFICADA,"Partida por el nivel · sin ayuda y sin deshacer","Rated game · no help, no takebacks"
+NIVEL_CAMBIO,"Tu nivel: %d → %d (%s)","Your rating: %d → %d (%s)"
+RIVAL_PIENSA,"%s está pensando…","%s is thinking…"
+RIVAL_RECHAZA_TABLAS,"%s rechaza las tablas.","%s declines the draw."
+SIN_DESHACER,"En una partida por el nivel no se deshace.","No takebacks in a rated game."
+TABLERO_EBANO,"Ébano","Ebony"
+TABLERO_CORAL,"Coral","Coral"
+TABLERO_JADE,"Jade","Jade"
+TABLERO_MEDIANOCHE,"Medianoche","Midnight"
+RIV_NICO_DESC,"Acaba de aprender y juega a toda velocidad. Le encanta atacar aunque no toque.","Just learned the game and plays at full speed. Loves to attack, ready or not."
+RIV_NICO_SALUDO,"¡Hola! Soy Nico. Aviso: muevo rápido.","Hi! I am Nico. Fair warning: I move fast."
+RIV_NICO_OTRA_VEZ,"¡Otra vez tú! Hoy vengo con más ganas.","You again! I am extra keen today."
+RIV_NICO_JAQUE,"¡Jaque! ¿Lo viste?","Check! Did you see that?"
+RIV_NICO_CAPTURA,"¡Esa pieza ya es mía!","That piece is mine now!"
+RIV_NICO_GANA,"¡Gané! ¡No me lo creo!","I won! I cannot believe it!"
+RIV_NICO_PIERDE,"Uy… bien jugado. ¿Otra?","Oops… well played. Another one?"
+RIV_NICO_TABLAS,"¿Empate? Bueno, me sirve.","A draw? Fine, I will take it."
+RIV_ROSA_DESC,"Juega todas las tardes en la plaza. Sin prisa, con cariño y con más mañas de las que aparenta.","Plays every afternoon in the square. No rush, plenty of warmth, and more tricks than she lets on."
+RIV_ROSA_SALUDO,"Siéntate, mijo. Juguemos tranquilos.","Sit down, dear. Let us play a calm one."
+RIV_ROSA_OTRA_VEZ,"Qué gusto verte de nuevo. ¿Jugamos?","How lovely to see you again. Shall we?"
+RIV_ROSA_JAQUE,"Jaque, con permiso.","Check, if you do not mind."
+RIV_ROSA_CAPTURA,"Esta me la guardo, gracias.","I will keep this one, thank you."
+RIV_ROSA_GANA,"Ay, hoy me salió bien. No te desanimes.","Oh, that went well for me today. Do not lose heart."
+RIV_ROSA_PIERDE,"Muy bien jugado. Así se aprende.","Very well played. That is how one learns."
+RIV_ROSA_TABLAS,"Tablas, y tan amigos.","A draw, and friends as ever."
+RIV_TOMAS_DESC,"Impaciente y directo: saca la dama pronto y va por el rey sin pedir permiso.","Impatient and direct: the queen comes out early and he goes for the king without asking."
+RIV_TOMAS_SALUDO,"Soy Tomás. No esperes una partida larga.","I am Tomás. Do not expect a long game."
+RIV_TOMAS_OTRA_VEZ,"Vuelves por más. Me gusta.","Back for more. I like that."
+RIV_TOMAS_JAQUE,"¡Jaque! Y voy por más.","Check! And there is more coming."
+RIV_TOMAS_CAPTURA,"Fuera del tablero.","Off the board."
+RIV_TOMAS_GANA,"Rápido y limpio. Así me gusta.","Quick and clean. Just how I like it."
+RIV_TOMAS_PIERDE,"Bah. La próxima te ataco antes.","Bah. Next time I attack sooner."
+RIV_TOMAS_TABLAS,"¿Tablas? Qué aburrido… pero vale.","A draw? How dull… but fine."
+RIV_LUCIA_DESC,"Estudiante ordenada. Desarrolla, enroca y no regala nada sin motivo.","A tidy student. Develops, castles and gives nothing away without a reason."
+RIV_LUCIA_SALUDO,"Hola, soy Lucía. Que sea una buena partida.","Hello, I am Lucía. Let us have a good game."
+RIV_LUCIA_OTRA_VEZ,"Hola de nuevo. Estuve repasando.","Hello again. I have been studying."
+RIV_LUCIA_JAQUE,"Jaque.","Check."
+RIV_LUCIA_CAPTURA,"Tomo nota… y tomo la pieza.","Noted… and taken."
+RIV_LUCIA_GANA,"Gracias por la partida. Salió como en el libro.","Thanks for the game. It went by the book."
+RIV_LUCIA_PIERDE,"Bien jugado. Voy a revisar esta partida.","Well played. I am going to review this one."
+RIV_LUCIA_TABLAS,"Tablas justas. Gracias.","A fair draw. Thank you."
+RIV_BETO_DESC,"Bromista de café. Regala peones con una sonrisa y vive de los gambitos.","The coffee-house joker. Gives pawns away with a smile and lives on gambits."
+RIV_BETO_SALUDO,"¡Beto para servirte! ¿Aceptas regalos?","Beto at your service! Do you accept gifts?"
+RIV_BETO_OTRA_VEZ,"¡Mi cliente favorito! Hoy traigo trucos nuevos.","My favourite customer! I brought new tricks today."
+RIV_BETO_JAQUE,"¡Jaque! Con cariño.","Check! With love."
+RIV_BETO_CAPTURA,"Gracias, no hacía falta.","Thanks, you should not have."
+RIV_BETO_GANA,"¡Ja! El café lo pagas tú.","Ha! Coffee is on you."
+RIV_BETO_PIERDE,"Me agarraste. El café va por mi cuenta.","You got me. Coffee is on me."
+RIV_BETO_TABLAS,"Tablas. Pagamos a medias.","A draw. We split the bill."
+RIV_IRENE_DESC,"Ingeniera. Arma siempre la misma estructura sólida y espera, con paciencia, a que algo cruja.","An engineer. Builds the same solid structure every time and waits, patiently, for something to creak."
+RIV_IRENE_SALUDO,"Irene. Empecemos cuando quieras.","Irene. Ready when you are."
+RIV_IRENE_OTRA_VEZ,"Segunda prueba. Veamos si se repite el resultado.","Second trial. Let us see if the result repeats."
+RIV_IRENE_JAQUE,"Jaque. Estaba calculado.","Check. As calculated."
+RIV_IRENE_CAPTURA,"Una pieza menos en la ecuación.","One piece fewer in the equation."
+RIV_IRENE_GANA,"El plan funcionó. Gracias por jugar.","The plan worked. Thanks for playing."
+RIV_IRENE_PIERDE,"Interesante. Tengo que corregir mi modelo.","Interesting. I need to fix my model."
+RIV_IRENE_TABLAS,"Tablas. Resultado razonable.","A draw. A reasonable result."
+RIV_SAMUEL_DESC,"Taxista y rey del blitz. Mueve antes de que termines de pensar y nunca deja de hablar.","Cab driver and blitz king. Moves before you finish thinking and never stops talking."
+RIV_SAMUEL_SALUDO,"¡Samuel! Rapidito, que tengo el taxi en doble fila.","Samuel here! Quick now, the cab is double-parked."
+RIV_SAMUEL_OTRA_VEZ,"¡Hombre, tú otra vez! Súbete, que arrancamos.","Hey, you again! Hop in, we are off."
+RIV_SAMUEL_JAQUE,"¡Jaque! Y sin taxímetro.","Check! And the meter is off."
+RIV_SAMUEL_CAPTURA,"Esa se viene conmigo.","That one rides with me."
+RIV_SAMUEL_GANA,"¡Carrera terminada! Gracias por viajar.","Ride over! Thanks for travelling."
+RIV_SAMUEL_PIERDE,"Buena esa. Me dejaste sin gasolina.","Nice one. You ran me out of fuel."
+RIV_SAMUEL_TABLAS,"Tablas. Ni para ti ni para mí.","A draw. Neither yours nor mine."
+RIV_VALENTINA_DESC,"Competitiva hasta en el desayuno. Busca partidas afiladas y no ofrece tablas.","Competitive even at breakfast. Looks for sharp games and never offers a draw."
+RIV_VALENTINA_SALUDO,"Valentina. Vengo a ganar.","Valentina. I am here to win."
+RIV_VALENTINA_OTRA_VEZ,"Otra vez frente a frente. Mejor para mí.","Face to face again. All the better for me."
+RIV_VALENTINA_JAQUE,"Jaque. Sigue.","Check. Keep going."
+RIV_VALENTINA_CAPTURA,"Mía.","Mine."
+RIV_VALENTINA_GANA,"Punto para mí. Vuelve cuando quieras.","My point. Come back whenever you like."
+RIV_VALENTINA_PIERDE,"Esto no se queda así. Revancha.","This is not over. Rematch."
+RIV_VALENTINA_TABLAS,"¿Tablas? No era la idea.","A draw? That was not the idea."
+RIV_RAMIRO_DESC,"Profesor paciente. Cambia piezas sin apuro y te lleva, despacio, a los finales que domina.","A patient teacher. Trades pieces unhurriedly and walks you, slowly, into the endgames he knows."
+RIV_RAMIRO_SALUDO,"Buenas, soy Ramiro. Sin prisa, que el ajedrez se disfruta.","Good day, I am Ramiro. No hurry: chess is to be enjoyed."
+RIV_RAMIRO_OTRA_VEZ,"Qué bueno verte volver. Eso es constancia.","Good to see you back. That is perseverance."
+RIV_RAMIRO_JAQUE,"Jaque, con calma.","Check, calmly."
+RIV_RAMIRO_CAPTURA,"Simplifiquemos un poco.","Let us simplify a little."
+RIV_RAMIRO_GANA,"Buena partida. La paciencia también juega.","Good game. Patience plays too."
+RIV_RAMIRO_PIERDE,"Excelente. Hoy la clase me la diste tú.","Excellent. Today the lesson was yours to give."
+RIV_RAMIRO_TABLAS,"Tablas bien trabajadas.","A hard-earned draw."
+RIV_SOFIA_DESC,"Fría y posicional. Mejora sus piezas una a una y aprieta sin hacer ruido.","Cool and positional. Improves her pieces one by one and squeezes without a sound."
+RIV_SOFIA_SALUDO,"Sofía. Suerte.","Sofía. Good luck."
+RIV_SOFIA_OTRA_VEZ,"Nos vemos de nuevo. Bien.","We meet again. Good."
+RIV_SOFIA_JAQUE,"Jaque.","Check."
+RIV_SOFIA_CAPTURA,"Gracias.","Thank you."
+RIV_SOFIA_GANA,"Partida limpia. Gracias.","A clean game. Thank you."
+RIV_SOFIA_PIERDE,"Bien. Mereces la victoria.","Good. You earned the win."
+RIV_SOFIA_TABLAS,"Tablas. Correcto.","A draw. Correct."
+RIV_AURELIO_DESC,"Veterano del club, cincuenta años de torneos. Juega las aperturas de siempre y las entiende mejor que nadie.","A club veteran with fifty years of tournaments. Plays the old openings and understands them better than anyone."
+RIV_AURELIO_SALUDO,"Don Aurelio, para servirle. Juguemos como se debe.","Don Aurelio, at your service. Let us play it properly."
+RIV_AURELIO_OTRA_VEZ,"Usted otra vez. Así me gustan los jóvenes: tercos.","You again. That is how I like the young: stubborn."
+RIV_AURELIO_JAQUE,"Jaque, joven.","Check, young one."
+RIV_AURELIO_CAPTURA,"Esto ya lo vi en el setenta y cuatro.","I saw this back in seventy-four."
+RIV_AURELIO_GANA,"La experiencia también cuenta. Buena partida.","Experience counts too. Good game."
+RIV_AURELIO_PIERDE,"Me quito el sombrero. Muy bien jugado.","I tip my hat. Very well played."
+RIV_AURELIO_TABLAS,"Tablas de caballeros.","A gentleman’s draw."
+RIV_ELENA_DESC,"La maestra de la escalera. Exigente, elegante y casi sin errores: ganarle es graduarse.","The master of the ladder. Demanding, elegant and nearly flawless: beating her is graduating."
+RIV_ELENA_SALUDO,"Soy Elena. Muéstrame lo que has aprendido.","I am Elena. Show me what you have learned."
+RIV_ELENA_OTRA_VEZ,"Has vuelto. Eso habla bien de ti.","You came back. That speaks well of you."
+RIV_ELENA_JAQUE,"Jaque.","Check."
+RIV_ELENA_CAPTURA,"Cada pieza tiene su precio.","Every piece has its price."
+RIV_ELENA_GANA,"Aún falta camino. Sigue estudiando.","There is still a way to go. Keep studying."
+RIV_ELENA_PIERDE,"Brillante. Ya no tengo nada que enseñarte.","Superb. I have nothing left to teach you."
+RIV_ELENA_TABLAS,"Tablas. Pocas veces las concedo.","A draw. I rarely grant one."
+VOZ_NUM_1,"uno","one"
+VOZ_NUM_2,"dos","two"
+VOZ_NUM_3,"tres","three"
+VOZ_NUM_4,"cuatro","four"
+VOZ_NUM_5,"cinco","five"
+VOZ_NUM_6,"seis","six"
+VOZ_NUM_7,"siete","seven"
+VOZ_NUM_8,"ocho","eight"
+VOZ_ENROQUE_LARGO,"enroque largo","queenside castling"
+VOZ_ENROQUE_CORTO,"enroque corto","kingside castling"
+VOZ_PIEZA_DESDE,"%s desde %s","%s from %s"
+VOZ_PIEZA_DE,"%s de %s","%s from %s"
+VOZ_CAPTURA,"%s captura en %s","%s takes on %s"
+VOZ_MUEVE,"%s a %s","%s to %s"
+VOZ_CORONA,", corona en %s",", promotes to %s"
+VOZ_MATE,", con mate",", checkmate"
+VOZ_JAQUE,", con jaque",", check"
+RIVAL_PRESENTACION_NIVEL,"Nivel %d","Level %d"
+RIV_NICO_JAQUE_ALT,"¡Uy, jaque!","Oh, check!"
+RIV_NICO_CAPTURA_ALT,"¡Toma! Otra para mi colección.","Yes! Another one for my collection."
+RIV_ROSA_JAQUE_ALT,"Mijo, te doy jaque.","Check, dear."
+RIV_ROSA_CAPTURA_ALT,"Ay, me llevo esta cosita.","Oh, I’ll take this little one."
+RIV_TOMAS_JAQUE_ALT,"Ahí va. ¡Jaque!","Here it comes. Check!"
+RIV_TOMAS_CAPTURA_ALT,"Esa se va. Sigamos.","That one’s gone. Let’s keep moving."
+RIV_LUCIA_JAQUE_ALT,"Bien, eso es jaque.","All right, that’s check."
+RIV_LUCIA_CAPTURA_ALT,"A ver… sí, me llevo esa pieza.","Let’s see… yes, I’ll take that piece."
+RIV_BETO_JAQUE_ALT,"¡Jaque! De parte de la casa.","Check! On the house."
+RIV_BETO_CAPTURA_ALT,"Bueno, si insistes… me la llevo.","Well, if you insist… I’ll take it."
+RIV_IRENE_JAQUE_ALT,"De acuerdo. Es jaque.","All right. That’s check."
+RIV_IRENE_CAPTURA_ALT,"Anotado. Una pieza menos.","Noted. One less piece."
+RIV_SAMUEL_JAQUE_ALT,"¡Jaque! Y seguimos.","Check! And we’re off again."
+RIV_SAMUEL_CAPTURA_ALT,"Venga, esa se baja aquí.","All right, that one gets off here."
+RIV_VALENTINA_JAQUE_ALT,"Eso es jaque. Te toca.","That’s check. Your move."
+RIV_VALENTINA_CAPTURA_ALT,"Sí, me quedo con esa.","Yes, I’ll keep that one."
+RIV_RAMIRO_JAQUE_ALT,"Un jaque por aquí. Tómate tu tiempo.","A little check here. Take your time."
+RIV_RAMIRO_CAPTURA_ALT,"Bien… cambiemos un poco el tablero.","All right… let’s change the board a little."
+RIV_SOFIA_JAQUE_ALT,"Te doy jaque.","You’re in check."
+RIV_SOFIA_CAPTURA_ALT,"La tomo.","I’ll take it."
+RIV_AURELIO_JAQUE_ALT,"Jaque, si me permite.","Check, if I may."
+RIV_AURELIO_CAPTURA_ALT,"Con su permiso, me llevo esta pieza.","With your permission, I’ll take this piece."
+RIV_ELENA_JAQUE_ALT,"Muy bien. Jaque.","Very well. Check."
+RIV_ELENA_CAPTURA_ALT,"Esa pieza se queda conmigo.","That piece stays with me."
+RIV_BOT_JUAN_JAQUE_ALT,"Bueno… ahí va un jaque.","Well… there’s a check."
+RIV_BOT_JUAN_CAPTURA_ALT,"Listo, me llevo esa pieza.","All right, I’ll take that piece."
+NAR_VOZ_MATE_0,"¡Jaque mate! Se acabó.","Checkmate! It’s over."
+NAR_VOZ_MATE_1,"El rey se quedó sin salida. Jaque mate.","The king has no way out. Checkmate."
+NAR_VOZ_MATE_2,"Y así termina la partida. Mate.","And that’s the game. Checkmate."
+NAR_VOZ_PROMOCION_0,"Ahí llegó el peón. ¡Coronó!","The pawn made it. Promotion!"
+NAR_VOZ_PROMOCION_1,"Un peón menos… y una pieza nueva en el tablero.","One less pawn… and a new piece on the board."
+NAR_VOZ_DAMA_0,"¡Uy! Cayó la dama.","Oh! The queen is gone."
+NAR_VOZ_DAMA_1,"Nos quedamos con una dama menos.","That’s one queen off the board."
+NAR_VOZ_DAMA_2,"Y se va la pieza más fuerte.","And off goes the strongest piece."
+NAR_VOZ_ENROQUE_0,"Enroque. El rey ya está a cubierto.","Castling. The king is tucked away."
+NAR_VOZ_ENROQUE_1,"Se enrocó. Ahora entra en juego la torre.","Castling brings the rook into play."
+NAR_VOZ_ENROQUE_2,"Ahí está el enroque.","There’s the castle."
+NAR_VOZ_JAQUE_0,"¡Jaque! Hay que responder.","Check! That needs an answer."
+NAR_VOZ_JAQUE_1,"El rey está en jaque.","The king is in check."
+NAR_VOZ_JAQUE_2,"Y ahora, jaque.","And now, check."
+REV_ANTERIOR,◀,◀
+REV_SIGUIENTE,▶,▶
+REV_AUTO,Explicar automáticamente,Explain automatically
+REV_SILENCIAR,Silenciar,Mute
+REV_REPRODUCIR,Reproducir,Play
+REV_PAUSAR,Pausar,Pause
+REV_VOZ_LOCAL,La voz del entrenador no está disponible. Suena la voz de Windows.,The coach voice is unavailable. Windows voice is playing.
+REV_VOZ_TEXTO,La voz no está disponible. Puedes leer la explicación.,Voice is unavailable. You can read the explanation.
+AJ_VELOCIDAD_VOZ,Velocidad de la voz del entrenador,Coach voice speed
+AJ_VOZ_PAUSADA,Pausada,Measured
+AJ_VOZ_125,"1,25×",1.25×
+FINAL_GUIA_SIGUIENTE,"Siguiente paso","Next step"
+FINAL_GUIA_REPETIR,"Volver al primer paso","Back to the first step"
+FINAL_GUIA_PASO,"Paso %d de %d — %s","Step %d of %d — %s"
+FIN_DAMA_P1,"Recorta el espacio del rey rival con la dama. Déjala a distancia de caballo del rey y copia sus desplazamientos cuando sea seguro.","Use your queen to cut down the enemy king's space. Keep a knight's move away from the king and mirror its moves when safe."
+FIN_DAMA_P2,"Cuando el rey rival llegue al borde, acerca tu rey. Deja una casilla de escape durante la maniobra para evitar el ahogado.","Once the enemy king reaches the edge, bring up your king. Leave an escape square while you manoeuvre to avoid stalemate."
+FIN_DAMA_P3,"Con tu rey cerca, da jaque mate con una dama protegida o fuera del alcance del rival. Revisa las fugas antes del jaque.","With your king close, give mate with a protected queen or one out of the enemy king's reach. Check the escape squares before giving check."
+FIN_DOS_TORRES_P1,"Coloca una torre en una fila que el rey rival ya no pueda cruzar. La otra torre queda libre para dar jaque en la fila siguiente.","Put one rook on a rank the enemy king can no longer cross. Use the other rook to give check on the next rank."
+FIN_DOS_TORRES_P2,"Alterna las torres como peldaños de una escalera. Si el rey se acerca a una de ellas, muévela al otro extremo sin soltar el corte.","Alternate the rooks like rungs on a ladder. If the king approaches a rook, swing it to the other end without giving up the cutoff."
+FIN_DOS_TORRES_P3,"Repite hasta el borde. La torre que da jaque remata y la otra impide que el rey vuelva a la fila anterior.","Repeat until the edge. One rook gives mate while the other prevents the king from returning to the previous rank."
+FIN_TORRE_P1,"Usa la torre para encerrar al rey rival en un rectángulo. Mantén la torre lejos del rey o protegida por el tuyo.","Use your rook to box in the enemy king. Keep the rook out of reach or protected by your king."
+FIN_TORRE_P2,"Acerca tu rey. Cuando ambos reyes queden frente a frente con una casilla entre ellos, un jaque lateral puede empujar al rival hacia el borde.","Bring up your king. When the kings face each other with one square between them, a sideways check can push the enemy king toward the edge."
+FIN_TORRE_P3,"Repite el corte desde una fila más cercana. En el borde, tu rey cubre las fugas y la torre da el jaque final.","Repeat the cutoff on a closer rank. At the edge, your king covers the escape squares and the rook delivers the final check."
+FIN_PEON_P1,"Lleva tu rey delante del peón y gana espacio con la oposición. Con los reyes frente a frente y una casilla entre ellos, el que mueve tiene que ceder el paso.","Bring your king in front of the pawn and use the opposition to gain space. When the kings face each other across one square, the side to move has to give way."
+FIN_PEON_P2,"Avanza el peón cuando tu rey pueda escoltarlo. Un avance a tiempo también puede dejarle el turno incómodo al defensor.","Advance the pawn when your king can escort it. A well-timed pawn move can also leave the defender with the awkward turn."
+FIN_PEON_P3,"Imagina un cuadrado con un lado desde el peón hasta la última fila. Si el rey rival está dentro o puede entrar en su turno, alcanza al peón si nadie lo bloquea. Si el peón puede salir dos casillas, dibuja el cuadrado una fila por delante.","Picture a square with one side stretching from the pawn to the last rank. An unhindered king can catch the pawn if it is inside or can enter on its turn. If the pawn can move two squares at first, draw the square one rank farther forward."
+FIN_PEON_DEFENSA_P1,"Pon tu rey entre el peón y la casilla de coronación. Desde ahí obligas al atacante a buscar una entrada por un lado.","Keep your king between the pawn and its promotion square. This forces the attacker to look for a way round."
+FIN_PEON_DEFENSA_P2,"Cuando el rey atacante se acerque, busca la oposición. Enfrenta ambos reyes con una casilla de separación y deja que mueva el rival.","When the attacking king approaches, look for the opposition. Face the two kings across one square and leave the move to your opponent."
+FIN_PEON_DEFENSA_P3,"Si el peón avanza, bloquea desde delante. Cede hacia tu propia última fila si es necesario y evita apartarte a un lado sin motivo.","If the pawn advances, block it from the front. Fall back toward your own back rank as needed and avoid stepping aside without a reason."
+FIN_RUPTURA_P1,"Avanza primero el peón central del grupo. Así obligas al rival a elegir con cuál de los dos peones vecinos captura.","Push the middle pawn first. This makes the opponent choose which neighbouring pawn to capture with."
+FIN_RUPTURA_P2,"Si captura, avanza tu peón del lado contrario. Cuando ese peón atraiga la última captura, libera el que dejaste en el otro extremo.","If Black captures, push your pawn on the opposite side. When that pawn attracts the last capture, release the one you left on the other wing."
+FIN_RUPTURA_P3,"Corre hacia la coronación con el peón libre. Comprueba con la regla del cuadrado si el rey rival llega y calcula también la carrera del otro peón.","Race the passed pawn toward promotion. Use the square rule to check whether the enemy king can catch it and calculate the other pawn's race too."
+FIN_LUCENA_P1,"Aparta todavía más al rey negro con un jaque de torre si amenaza acercarse. Deja tu peón a un paso de coronar protegido por tu rey.","Drive the black king farther away with a rook check if it threatens to approach. Keep the pawn one step from promotion, guarded by your king."
+FIN_LUCENA_P2,"Prepara la torre en la cuarta fila para construir el puente. Empieza a sacar tu rey de la casilla de coronación y mantenlo cerca del peón.","Set up your rook on the fourth rank to build the bridge. Start bringing the king out of the promotion square, keeping it close to the pawn."
+FIN_LUCENA_P3,"Acércate lo suficiente a tu torre para interponerla ante el jaque. Ese es el puente. Cuando el rival ya no pueda dar jaque ni tomar el peón, corona.","Bring the king close enough for your rook to interpose against a check. That is the bridge. Promote once the defender can neither check nor take the pawn."
+FIN_PHILIDOR_P1,"Con el rey delante del peón, usa la torre para impedir que el rey atacante cruce la sexta fila de las blancas.","With your king in front of the pawn, use your rook to keep the attacking king from crossing White's sixth rank."
+FIN_PHILIDOR_P2,"Espera en esa fila mientras el peón siga atrás. Si el peón avanza a la sexta, el rey atacante pierde el refugio que tenía delante de él.","Wait on that rank while the pawn stays back. If it advances to the sixth, the attacking king loses its shelter in front of the pawn."
+FIN_PHILIDOR_P3,"Entonces retira la torre para dar jaques por detrás. Conserva distancia entre la torre y el rey que quieres hostigar.","Now pull your rook back to give checks from behind. Keep some distance between the rook and the king you are checking."
+FIN_DAMA_PEON_P1,"Frena la coronación con jaques de dama. Intenta obligar al rey rival a ponerse justo delante de su propio peón.","Stop promotion with queen checks. Try to force the enemy king directly in front of its own pawn."
+FIN_DAMA_PEON_P2,"Mientras el rey bloquee su peón, aprovecha un turno para acercar el tuyo. Si vuelve a amenazar coronar, repite los jaques.","While the king blocks its own pawn, take a turn to bring your king closer. Repeat the checks whenever promotion is threatened again."
+FIN_DAMA_PEON_P3,"Con ayuda de tu rey, captura el peón y remata el final. Este método cambia con peones de torre o de alfil, donde puede haber ahogado.","With your king's help, take the pawn and finish the endgame. This method changes against rook or bishop pawns, where stalemate can intervene."
+FIN_DOS_ALFILES_P1,"Pon los alfiles en diagonales vecinas para formar una barrera de ambos colores. Evita que el rey rival se cuele entre los dos.","Put the bishops on neighbouring diagonals to form a barrier on both colours. Keep the enemy king from slipping between them."
+FIN_DOS_ALFILES_P2,"Trae tu rey y avanza la barrera cuando esté protegida. Trabaja hacia un borde y después hacia una esquina.","Bring up your king and move the barrier forward when it is safe. Work toward an edge and then toward a corner."
+FIN_DOS_ALFILES_P3,"En la esquina, un alfil da jaque por su diagonal y el otro cubre la fuga del color contrario. Tu rey completa la red.","In the corner, one bishop checks along its diagonal and the other covers the escape square of the opposite colour. Your king completes the mating net."
+GUIA_TITULO,Tu primera partida,Your first game
+GUIA_TEXTO,Un peón llega a la octava fila jugada a jugada. Juega contra %s para estimar tu nivel. Después el entrenador repasará contigo las decisiones de la partida.,A pawn reaches the eighth rank one move at a time. Play %s to estimate your level. Then the coach will go over your decisions with you.
+GUIA_REPETIR_TEXTO,Tu primera partida está guardada. Puedes volver a escuchar el repaso y retomar tu ruta de aprendizaje.,Your first game is saved. You can listen to the review again and pick up your learning path.
+GUIA_JUGAR,Jugar la partida de ubicación,Play the placement game
+GUIA_REVISAR,Volver a revisar mi partida,Review my game again
+GUIA_PUZZLES,Puzzles de ubicación,Placement puzzles
+GUIA_PUZZLES_NOTA,Resuelve hasta diez puzzles para afinar la elección de rival. Puedes jugar la partida en cualquier momento.,Solve up to ten puzzles to help choose an opponent. You can play the game at any time.
+GUIA_PUZZLES_CUENTA,Ubicación táctica · %d de 10,Tactical placement · %d of 10
+GUIA_VOLVER_PARTIDA,Volver a la guía,Return to the guide
+GUIA_SALTAR,Saltar la guía,Skip the guide
+GUIA_AJUSTES,Volver a ver la guía de inicio,See the first-game guide again
+GUIA_RESUMEN,Mi ruta,My path
+GUIA_RESUMEN_T,Qué puedes mejorar,What to work on
+GUIA_MEJORA_APERTURA,Repasa las decisiones de la apertura y la salida de las piezas.,Review your opening decisions and piece development.
+GUIA_MEJORA_TACTICA,Revisa las posiciones del medio juego donde cambió la ventaja.,Review the middlegame positions where the evaluation swung.
+GUIA_MEJORA_FINAL,Practica las posiciones del final donde perdiste ventaja.,Practise the endgame positions where your chances fell.
+GUIA_PRACTICA,Sigue con los ejercicios de la ruta para practicar a tu nivel.,Follow the exercises in your path to practise at your level.
+GUIA_PRIMER_PASO,Tu primer paso · %s,Your first step · %s
+GUIA_PRACTICAR,Empezar el primer paso,Start the first step
+AJ_VISTA_3D_T,Vista 3D,3D view
+AJ_VISTA_3D,Ver el tablero en 3D,Show the board in 3D
+AJ_CALIDAD_3D,Calidad 3D,3D quality
+CALIDAD_0,Baja,Low
+CALIDAD_1,Media,Medium
+CALIDAD_2,Alta,High
+CALIDAD_3,Ultra,Ultra
+AJ_LIMITE_FPS,Límite de fotogramas,Frame rate limit
+FPS_PANTALLA,Pantalla,Display
+AJ_CAMARA_3D,"La cámara acompaña: se acerca cuando se come una pieza, en los jaques y en el mate","Camera follows the action: it moves in when a piece is taken, on checks and on mate"
+AJ_VISTA_3D_NOTA,"Con la rueda del ratón apretada giras la cámara; la rueda la aleja o la vuelve a acercar; doble clic con ella la deja como estaba. «Pantalla» usa la frecuencia del monitor; en segundo plano baja a 30.","Hold the mouse wheel to orbit the camera; scroll to pull it back or bring it in again; double-click it to reset. “Display” matches the monitor’s refresh rate; in the background it drops to 30."
+AJ_PIEZAS_3D,Piezas 3D,3D pieces
+PIEZAS_3D_CLASICO,Clásicas,Classic
+PIEZAS_3D_TORNEADO,Torneadas,Turned
+AJ_FONDO_3D,Ambiente,Setting
+FONDO_3D_ESTUDIO,Estudio,Study
+FONDO_3D_SALA,Sala de piedra,Stone hall
+FONDO_3D_NINGUNO,Sin fondo,No backdrop
+VISTA_3D,Ver en 3D,3D view
+VISTA_2D,Ver en 2D,2D view
+VISTA_AYUDA,"Cambia entre el tablero plano y el 3D sin perder la partida","Switch between the flat and the 3D board without losing the game"
+AJ_ESCALA_NOTA,"La interfaz crece hasta donde cabe en la ventana: los tamaños más grandes piden una ventana o una pantalla más grande (200 % es para 4K).","The interface grows as far as the window allows: the larger sizes need a bigger window or screen (200 % is meant for 4K)."

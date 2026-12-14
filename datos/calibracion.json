@@ -1,0 +1,135 @@
+{
+	"escala": "Stockfish UCI_Elo (anclas a 100 ms por jugada)",
+	"fecha": "2026-12-10",
+	"niveles": {
+		"1": {
+			"elo": 790,
+			"margen": 160,
+			"nominal": 500,
+			"partidas": 30
+		},
+		"2": {
+			"elo": 1050,
+			"margen": 120,
+			"nominal": 750,
+			"partidas": 50
+		},
+		"3": {
+			"elo": 1320,
+			"margen": 100,
+			"nominal": 950,
+			"partidas": 50
+		},
+		"4": {
+			"elo": 1330,
+			"margen": 90,
+			"nominal": 1350,
+			"partidas": 60
+		},
+		"5": {
+			"elo": 1670,
+			"margen": 100,
+			"nominal": 1550,
+			"partidas": 60
+		},
+		"6": {
+			"elo": 1830,
+			"margen": 110,
+			"nominal": 1750,
+			"partidas": 60
+		},
+		"7": {
+			"elo": 2020,
+			"margen": 110,
+			"nominal": 1950,
+			"partidas": 60
+		},
+		"8": {
+			"elo": 2310,
+			"margen": 110,
+			"nominal": 2200,
+			"partidas": 50
+		},
+		"9": {
+			"elo": 2650,
+			"margen": 130,
+			"nominal": 2600,
+			"partidas": 40
+		}
+	},
+	"partidas": 740,
+	"rivales": {
+		"aurelio": {
+			"elo": 1600,
+			"margen": 120,
+			"nominal": 1900,
+			"partidas": 60
+		},
+		"beto": {
+			"elo": 1400,
+			"margen": 90,
+			"nominal": 1200,
+			"partidas": 60
+		},
+		"elena": {
+			"elo": 2340,
+			"margen": 110,
+			"nominal": 2200,
+			"partidas": 60
+		},
+		"irene": {
+			"elo": 1400,
+			"margen": 90,
+			"nominal": 1300,
+			"partidas": 60
+		},
+		"lucia": {
+			"elo": 1340,
+			"margen": 100,
+			"nominal": 1100,
+			"partidas": 50
+		},
+		"nico": {
+			"elo": 820,
+			"margen": 140,
+			"nominal": 600,
+			"partidas": 40
+		},
+		"ramiro": {
+			"elo": 1470,
+			"margen": 100,
+			"nominal": 1600,
+			"partidas": 60
+		},
+		"rosa": {
+			"elo": 1130,
+			"margen": 110,
+			"nominal": 800,
+			"partidas": 50
+		},
+		"samuel": {
+			"elo": 1460,
+			"margen": 90,
+			"nominal": 1400,
+			"partidas": 60
+		},
+		"sofia": {
+			"elo": 1600,
+			"margen": 100,
+			"nominal": 1700,
+			"partidas": 60
+		},
+		"tomas": {
+			"elo": 1290,
+			"margen": 100,
+			"nominal": 1000,
+			"partidas": 50
+		},
+		"valentina": {
+			"elo": 1470,
+			"margen": 90,
+			"nominal": 1500,
+			"partidas": 60
+		}
+	}
+}

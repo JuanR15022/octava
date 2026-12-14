@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cp4yfky772tue"
+
+[deps]
+
+files=["res://i18n/aprender.es.translation", "res://i18n/aprender.en.translation"]
+
+source_file="res://i18n/aprender.csv"
+dest_files=["res://i18n/aprender.es.translation", "res://i18n/aprender.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
